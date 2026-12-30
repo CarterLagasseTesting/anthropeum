@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-08",
+    "score": 57234,
+    "tiles": "BRGGYYYYYG",
+    "pct": null
+  },
+  {
+    "date": "2026-12-09",
+    "score": 66509,
+    "tiles": "BRYGGRGGBG",
+    "pct": null
+  },
+  {
+    "date": "2026-12-10",
+    "score": 75756,
+    "tiles": "GYBYGGBGBG",
+    "pct": null
+  },
+  {
+    "date": "2026-12-11",
+    "score": 68315,
+    "tiles": "GBYYBGYGGY",
+    "pct": null
+  },
+  {
+    "date": "2026-12-12",
+    "score": 84117,
+    "tiles": "BBGGGYBBGB",
+    "pct": null
+  },
+  {
+    "date": "2026-12-13",
+    "score": 56895,
+    "tiles": "GRBRGGGRBY",
+    "pct": null
+  },
+  {
+    "date": "2026-12-14",
+    "score": 70947,
+    "tiles": "GBGBGGGYGR",
+    "pct": null
+  },
+  {
     "date": "2026-12-15",
     "score": 70481,
     "tiles": "YGRBGGBBGY",
