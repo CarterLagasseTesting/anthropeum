@@ -1,0 +1,221 @@
+{
+  "version": 1,
+  "date": "2026-08-23",
+  "tiles": "BGYYYYGGBY",
+  "score": 67070,
+  "percentile": null,
+  "scorecard": null,
+  "vsAverage": null,
+  "rounds": [
+    {
+      "round": 1,
+      "url": null,
+      "museum": null,
+      "museumId": null,
+      "artifactId": "256403",
+      "score": 10000,
+      "locationScore": 5000,
+      "timeScore": 5000,
+      "distanceKm": 0,
+      "yearError": 0,
+      "guess": {
+        "lat": 40.78100384913523,
+        "lng": 14.919433593750002,
+        "year": 125
+      },
+      "vsAverage": null,
+      "answer": {
+        "inside": true
+      }
+    },
+    {
+      "round": 2,
+      "url": null,
+      "museum": null,
+      "museumId": null,
+      "artifactId": "544172",
+      "score": 7362,
+      "locationScore": 5000,
+      "timeScore": 2362,
+      "distanceKm": 0,
+      "yearError": 750,
+      "guess": {
+        "lat": 30.069404565288913,
+        "lng": 31.135253906250004,
+        "year": -1250
+      },
+      "vsAverage": null,
+      "answer": {
+        "inside": true
+      }
+    },
+    {
+      "round": 3,
+      "url": null,
+      "museum": null,
+      "museumId": null,
+      "artifactId": "316485",
+      "score": 5498,
+      "locationScore": 1086,
+      "timeScore": 4412,
+      "distanceKm": 3053.868512002933,
+      "yearError": 125,
+      "guess": {
+        "lat": 33.35912916456541,
+        "lng": -7.822265625000001,
+        "year": 1125
+      },
+      "vsAverage": null,
+      "answer": {
+        "inside": false
+      }
+    },
+    {
+      "round": 4,
+      "url": null,
+      "museum": null,
+      "museumId": null,
+      "artifactId": "319071",
+      "score": 4413,
+      "locationScore": 460,
+      "timeScore": 3953,
+      "distanceKm": 4770.4965528667335,
+      "yearError": 235,
+      "guess": {
+        "lat": 19.543381826132325,
+        "lng": -98.28538781363395,
+        "year": 1375
+      },
+      "vsAverage": null,
+      "answer": {
+        "inside": false
+      }
+    },
+    {
+      "round": 5,
+      "url": null,
+      "museum": null,
+      "museumId": null,
+      "artifactId": "446819",
+      "score": 4353,
+      "locationScore": 364,
+      "timeScore": 3989,
+      "distanceKm": 5241.638179016264,
+      "yearError": 226,
+      "guess": {
+        "lat": 30.031575406680158,
+        "lng": 98.08593750000001,
+        "year": 1125
+      },
+      "vsAverage": null,
+      "answer": {
+        "inside": false
+      }
+    },
+    {
+      "round": 6,
+      "url": null,
+      "museum": null,
+      "museumId": null,
+      "artifactId": "316566",
+      "score": 5001,
+      "locationScore": 1,
+      "timeScore": 5000,
+      "distanceKm": 18158.833400441756,
+      "yearError": 0,
+      "guess": {
+        "lat": -17.852463952815537,
+        "lng": 178.06640625,
+        "year": 1625
+      },
+      "vsAverage": null,
+      "answer": {
+        "inside": false
+      }
+    },
+    {
+      "round": 7,
+      "url": null,
+      "museum": null,
+      "museumId": null,
+      "artifactId": "54245",
+      "score": 7152,
+      "locationScore": 2152,
+      "timeScore": 5000,
+      "distanceKm": 1686.4862970172942,
+      "yearError": 0,
+      "guess": {
+        "lat": 30.676553246395823,
+        "lng": 81.21093750000001,
+        "year": 1375
+      },
+      "vsAverage": null,
+      "answer": {
+        "inside": false
+      }
+    },
+    {
+      "round": 8,
+      "url": null,
+      "museum": null,
+      "museumId": null,
+      "artifactId": "38245",
+      "score": 8862,
+      "locationScore": 3862,
+      "timeScore": 5000,
+      "distanceKm": 516.7078233131214,
+      "yearError": 0,
+      "guess": {
+        "lat": 28.61357516364365,
+        "lng": 77.73925781250001,
+        "year": 625
+      },
+      "vsAverage": null,
+      "answer": {
+        "inside": false
+      }
+    },
+    {
+      "round": 9,
+      "url": null,
+      "museum": null,
+      "museumId": null,
+      "artifactId": "456181",
+      "score": 9412,
+      "locationScore": 5000,
+      "timeScore": 4412,
+      "distanceKm": 0,
+      "yearError": 125,
+      "guess": {
+        "lat": 40.7811002145488,
+        "lng": 16.171875000000004,
+        "year": 125
+      },
+      "vsAverage": null,
+      "answer": {
+        "inside": true
+      }
+    },
+    {
+      "round": 10,
+      "url": null,
+      "museum": null,
+      "museumId": null,
+      "artifactId": "501990",
+      "score": 5017,
+      "locationScore": 824,
+      "timeScore": 4193,
+      "distanceKm": 3606.280862214503,
+      "yearError": 176,
+      "guess": {
+        "lat": 48.16722855810057,
+        "lng": -70.57617187500001,
+        "year": 1375
+      },
+      "vsAverage": null,
+      "answer": {
+        "inside": false
+      }
+    }
+  ]
+}
